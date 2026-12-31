@@ -1,0 +1,25 @@
+[project]
+    authors = [
+        { name = "Selvaganapathi-A", email = "selvaganapathi066@gmail.com" },
+    ]
+    dependencies = [
+        "attrs>=26.1.0",
+        "datasketch>=2.1.0",
+        "regex>=2026.12.19",
+        "sqlalchemy>=2.1.10",
+    ]
+    description = "Add your description here"
+    name = "maple"
+    readme = "README.md"
+    requires-python = ">=3.15.2"
+    version = "0.1.0"
+
+    [project.scripts]
+        maple     = "maple:main"
+
+[build-system]
+    build-backend = "uv_build"
+    requires      = ["uv_build>=0.14.0,<0.15.0"]
+
+[dependency-groups]
+    dev = ["ruff>=0.17.6"]
